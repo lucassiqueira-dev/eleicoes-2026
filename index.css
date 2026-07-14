@@ -1,0 +1,432 @@
+/* ==========================================================================
+   CONFIGURAÇÕES GLOBAIS E CORES DE SISTEMA
+   ========================================================================== */
+:root {
+    --bg-fundo: #f8fafc;           /* Fundo off-white acinzentado premium */
+    --texto-principal: #0f172a;    /* Azul-escuro quase preto para os títulos */
+    --texto-secundario: #475569;   /* Cinza para descrições longas */
+    --cor-destaque: #0f172a;       /* Cor forte para botões primários */
+    --borda-suave: #e2e8f0;        
+    --fundo-card: #ffffff;
+    --sombra-premium: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-fundo);
+    color: var(--texto-principal);
+    line-height: 1.6;
+}
+
+.container {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+/* ==========================================================================
+   CABEÇALHO (HEADER)
+   ========================================================================== */
+.header-principal {
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--borda-suave);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    padding: 1.2rem 0;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--texto-principal);
+}
+
+.logo h1 span {
+    color: #475569;
+    font-weight: 400;
+}
+
+.menu-navegacao a {
+    text-decoration: none;
+    color: var(--texto-secundario);
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-left: 1.5rem;
+    transition: color 0.2s ease;
+}
+
+.menu-navegacao a:hover {
+    color: var(--texto-principal);
+}
+
+/* ==========================================================================
+   APRESENTAÇÃO (HERO - TOTALMENTE CENTRALIZADA)
+   ========================================================================== */
+.secao-apresentacao {
+    padding: 6rem 0;
+    text-align: center;
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--borda-suave);
+}
+
+.apresentacao-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 750px;
+}
+
+.badge-neutral {
+    background-color: #f1f5f9;
+    color: #475569;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.4rem 1rem;
+    border-radius: 999px;
+    border: 1px solid var(--borda-suave);
+    margin-bottom: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.secao-apresentacao h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    line-height: 1.15;
+    margin-bottom: 1.5rem;
+    color: var(--texto-principal);
+    letter-spacing: -1px;
+}
+
+.secao-apresentacao p {
+    font-size: 1.15rem;
+    color: var(--texto-secundario);
+    margin-bottom: 2rem;
+}
+
+/* Botões */
+.btn {
+    display: inline-block;
+    padding: 0.85rem 2rem;
+    border-radius: 8px;
+    font-weight: 700;
+    text-decoration: none;
+    font-size: 1rem;
+    transition: transform 0.1s ease, filter 0.2s ease;
+}
+
+.btn-principal {
+    background-color: var(--cor-destaque);
+    color: #ffffff;
+}
+
+.btn-principal:hover {
+    filter: brightness(1.2);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+/* ==========================================================================
+   SEÇÃO DE PESQUISAS
+   ========================================================================== */
+.secao-pesquisas {
+    padding: 5rem 0;
+    text-align: center;
+}
+
+.pesquisas-container {
+    max-width: 800px;
+}
+
+.secao-pesquisas h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 1rem;
+}
+
+.secao-pesquisas p {
+    color: var(--texto-secundario);
+    margin-bottom: 2.5rem;
+}
+
+.grafico-box {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 16px;
+    box-shadow: var(--sombra-premium);
+    border: 1px solid var(--borda-suave);
+    margin-bottom: 1.5rem;
+    display: flex;
+    justify-content: center;
+}
+
+.imagem-pesquisa {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.pesquisa-creditos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 0 0.5rem;
+}
+
+.nota-legenda {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+}
+
+.fonte-data {
+    font-size: 0.85rem;
+    color: var(--texto-secundario);
+    display: flex;
+    gap: 1rem;
+}
+
+/* ==========================================================================
+   BARRA DE BUSCA CENTRALIZADA
+   ========================================================================== */
+.secao-filtros {
+    padding: 4rem 0 2rem 0;
+    background-color: #ffffff;
+    border-top: 1px solid var(--borda-suave);
+    border-bottom: 1px solid var(--borda-suave);
+    text-align: center;
+}
+
+.filtros-centralizados {
+    max-width: 800px;
+}
+
+.secao-filtros h3 {
+    font-size: 1.5rem;
+    font-weight: 800;
+    margin-bottom: 1.5rem;
+}
+
+.filtros-container {
+    display: grid;
+    grid-template-columns: 2.5fr 1fr;
+    gap: 1rem;
+    background-color: var(--bg-fundo);
+    padding: 0.75rem;
+    border-radius: 12px;
+    border: 1px solid var(--borda-suave);
+}
+
+.busca-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.busca-icone {
+    position: absolute;
+    left: 1rem;
+    font-size: 1.1rem;
+    color: #94a3b8;
+}
+
+.busca-input {
+    width: 100%;
+    padding: 0.85rem 1rem 0.85rem 2.8rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    font-size: 1rem;
+    background-color: #ffffff;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+.busca-input:focus {
+    border-color: #cbd5e1;
+}
+
+.select-estado {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background-color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--texto-secundario);
+    outline: none;
+    cursor: pointer;
+}
+
+.select-estado:focus {
+    border-color: #cbd5e1;
+}
+
+/* ==========================================================================
+   GRID DE CANDIDATOS
+   ========================================================================== */
+.container-grid {
+    max-width: 1040px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+}
+
+.candidatos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+    gap: 2.5rem;
+}
+
+/* Estilo do Card Individual */
+.card-candidato {
+    background-color: var(--fundo-card);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: var(--sombra-premium);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease;
+    border-top: 6px solid #cbd5e1; /* Cor injetada pelo JS */
+    border-left: 1px solid rgba(0, 0, 0, 0.02);
+    border-right: 1px solid rgba(0, 0, 0, 0.02);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.02);
+}
+
+.card-candidato:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.card-topo-foto {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    overflow: hidden;
+    background-color: #f1f5f9;
+}
+
+.card-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.card-candidato:hover .card-foto {
+    transform: scale(1.04);
+}
+
+.card-partido-tag {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    color: #ffffff;
+    padding: 0.35rem 0.85rem;
+    border-radius: 6px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.15);
+}
+
+.card-conteudo {
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.card-conteudo h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--texto-principal);
+    margin-bottom: 0.3rem;
+}
+
+.card-cargo {
+    font-size: 0.8rem;
+    color: var(--texto-secundario);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.card-slogan {
+    font-size: 0.95rem;
+    color: var(--texto-secundario);
+    font-style: italic;
+    margin-bottom: 1.5rem;
+    flex-grow: 1;
+    display: block;
+    max-height: 2.8em;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.btn-perfil {
+    display: block;
+    width: 100%;
+    text-align: center;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 0.85rem;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: filter 0.2s ease;
+}
+
+/* Mensagem caso busca venha vazia */
+.sem-resultados {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 3rem 0;
+    font-size: 1.1rem;
+    color: var(--texto-secundario);
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+.footer-principal {
+    text-align: center;
+    padding: 3rem 0;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--borda-suave);
+    background-color: #ffffff;
+}
+
+/* Responsivo */
+@media (max-width: 640px) {
+    .secao-apresentacao h2 {
+        font-size: 2.1rem;
+    }
+    .filtros-container {
+        grid-template-columns: 1fr;
+        padding: 0.5rem;
+    }
+    .pesquisa-creditos {
+        flex-direction: column;
+        align-items: center;
+    }
+}

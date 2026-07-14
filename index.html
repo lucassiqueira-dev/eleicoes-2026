@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eleições 2026 — Guia do Eleitor Consciente</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header-principal">
+        <div class="container header-container">
+            <div class="logo">
+                <h1>Eleições <span>2026</span></h1>
+            </div>
+            <nav class="menu-navegacao">
+                <a href="#apresentacao">Início</a>
+                <a href="#pesquisas">Pesquisas</a>
+                <a href="#candidatos">Presidenciáveis</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="apresentacao" class="secao-apresentacao">
+        <div class="container apresentacao-container">
+            <span class="badge-neutral">Painel Informativo Federal</span>
+            <h2>Seu guia neutro para o voto consciente em 2026</h2>
+            <p>
+                Bem-vindo ao portal de informações eleitorais. Aqui você encontrará, de forma clara, 
+                imparcial e organizada, a história dos principais partidos políticos, as biografias 
+                dos pré-candidatos à Presidência da República e as projeções para o governo do seu estado. 
+                Explore, compare e decida o futuro do nosso país com consciência.
+            </p>
+            <div class="acoes-apresentacao">
+                <a href="#candidatos" class="btn btn-principal">Conhecer Pré-Candidatos</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="pesquisas" class="secao-pesquisas">
+        <div class="container pesquisas-container">
+            <h2>Cenário Político Atual</h2>
+            <p>
+                Confira a média agregada das intenções de voto para a eleição presidencial de 2026. 
+                Os dados mostram o panorama atualizado com base nos principais levantamentos metodológicos do país.
+            </p>
+            
+            <div class="grafico-box">
+                <img src="assets/pesquisas/cenario-presidenscial.png" alt="Gráfico das Intenções de Voto Presidencial 2026" class="imagem-pesquisa" onerror="this.style.display='none';">
+            </div>
+
+            <div class="pesquisa-creditos">
+                <p class="nota-legenda">*Inclui: voto branco, nulo, não sabe, não respondeu e não vai votar.</p>
+                <div class="fonte-data">
+                    <span><strong>Fonte:</strong> PollingData</span>
+                    <span><strong>Última atualização:</strong> Julho de 2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="candidatos" class="secao-filtros">
+        <div class="container filtros-centralizados">
+            <h3>Selecione e Filtre os Pré-Candidatos</h3>
+            <div class="filtros-container">
+                <div class="busca-wrapper">
+                    <span class="busca-icone">🔍</span>
+                    <input 
+                        type="text" 
+                        id="busca-candidato" 
+                        class="busca-input" 
+                        placeholder="Pesquise por nome ou partido (ex: PT, NOVO)..."
+                    >
+                </div>
+                
+                <div class="select-wrapper">
+                    <select id="filtro-estado" class="select-estado">
+                        <option value="todos">Todos os Estados (Origem)</option>
+                        <option value="SP">São Paulo (SP)</option>
+                        <option value="MG">Minas Gerais (MG)</option>
+                        <option value="RJ">Rio de Janeiro (RJ)</option>
+                        <option value="GO">Goiás (GO)</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <main class="container-grid">
+        <div id="grid-candidatos" class="candidatos-grid">
+            </div>
+    </main>
+    <section id="contato" class="secao-contato" style="padding: 4rem 0; background-color: #ffffff; border-top: 1px solid var(--borda-suave);">
+        <div class="container" style="max-width: 600px;">
+            <h2 style="text-align: center; margin-bottom: 1rem; font-weight: 800;">Fale Conosco</h2>
+            <p style="text-align: center; color: var(--texto-secundario); margin-bottom: 2rem;">
+                Tem dúvidas ou sugestões sobre o portal? Envie uma mensagem para a nossa equipe.
+            </p>
+            
+            <form id="form-contato" style="display: flex; flex-direction: column; gap: 1.2rem;">
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label for="nome" style="font-weight: 600; font-size: 0.9rem;">Nome Completo</label>
+                    <input type="text" id="nome" required style="padding: 0.8rem; border: 1px solid var(--borda-suave); border-radius: 8px; outline: none;">
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label for="email" style="font-weight: 600; font-size: 0.9rem;">E-mail</label>
+                    <input type="email" id="email" required style="padding: 0.8rem; border: 1px solid var(--borda-suave); border-radius: 8px; outline: none;">
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 1rem;">
+                    <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                        <label for="cep" style="font-weight: 600; font-size: 0.9rem;">CEP</label>
+                        <input type="text" id="cep" placeholder="00000-000" maxlength="9" required style="padding: 0.8rem; border: 1px solid var(--borda-suave); border-radius: 8px; outline: none;">
+                    </div>
+                    <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                        <label for="cidade-estado" style="font-weight: 600; font-size: 0.9rem;">Cidade</label>
+                        <input type="text" id="cidade-estado" placeholder="Preenchido automaticamente" readonly style="padding: 0.8rem; border: 1px solid var(--borda-suave); border-radius: 8px; background-color: #f1f5f9; outline: none;">
+                    </div>
+                </div>
+
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <label for="mensagem" style="font-weight: 600; font-size: 0.9rem;">Mensagem</label>
+                    <textarea id="mensagem" rows="4" required style="padding: 0.8rem; border: 1px solid var(--borda-suave); border-radius: 8px; outline: none; resize: none;"></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-principal" style="border: none; cursor: pointer; width: 100%;">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="footer-principal">
+        <div class="container">
+            <p>© 2026 Eleições — Plataforma de Orientação ao Eleitor de forma Neutra.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

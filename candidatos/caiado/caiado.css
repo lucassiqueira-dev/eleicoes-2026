@@ -1,0 +1,250 @@
+/* ==========================================================================
+   VARIÁVEIS DE CORES (União Brasil - Azul Escuro e Ouro)
+   ========================================================================== */
+:root {
+    /* Paleta temática do candidato (União Brasil) */
+    --cor-primaria: #002d62;       /* Azul Escuro União */
+    --cor-primaria-hover: #001b3d; 
+    --cor-secundaria: #ffb81c;     /* Amarelo/Ouro */
+    --cor-badge: #d0deee;          /* Azul acinzentado claro para badge */
+    --cor-texto-badge: #002d62;    
+    
+    /* Fundo Temático Azul-Acinzentado Suave (Fundo elegante sem branco) */
+    --bg-gradiente-inicio: #ebf1f6; /* Azul bem clarinho fosco no topo */
+    --bg-gradiente-fim: #dae3eb;    /* Cinza-azulado suave no final */
+    
+    /* Configurações Globais de Layout */
+    --texto-escuro: #101d2c;       /* Texto quase preto azulado */
+    --texto-claro: #3e4d5e;        /* Texto secundário cinza-escuro */
+    --card-bg: #f4f8fb;            /* Cards em um tom off-white levemente azulado */
+}
+
+/* ==========================================================================
+   ESTILOS GERAIS
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, var(--bg-gradiente-inicio) 0%, var(--bg-gradiente-fim) 100%);
+    background-attachment: fixed;
+    color: var(--texto-escuro);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* ==========================================================================
+   CABEÇALHO INTERNO
+   ========================================================================== */
+.header-candidato {
+    background-color: var(--card-bg);
+    border-bottom: 3px solid var(--cor-secundaria); /* Detalhe ouro no topo */
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.container-interno {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.btn-voltar {
+    color: var(--cor-primaria);
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.btn-voltar:hover {
+    color: var(--cor-primaria-hover);
+}
+
+.categoria-badge {
+    background-color: var(--cor-badge);
+    color: var(--cor-texto-badge);
+    padding: 0.4rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+/* ==========================================================================
+   CONTEÚDO PRINCIPAL (LAYOUT)
+   ========================================================================== */
+.perfil-container {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+/* Seção do Topo (Foto e Título) */
+.perfil-topo {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2.5rem;
+    display: flex;
+    gap: 2.5rem;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    margin-bottom: 2rem;
+}
+
+.foto-container {
+    flex-shrink: 0;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid var(--cor-primaria); /* Borda azul marinho */
+}
+
+.foto-candidato {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-candidato {
+    flex-grow: 1;
+}
+
+.partido-tag {
+    color: var(--cor-primaria);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.info-candidato h1 {
+    font-size: 2.5rem;
+    margin: 0.5rem 0;
+    color: var(--texto-escuro);
+}
+
+.slogan-candidato {
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--texto-claro);
+    margin-bottom: 1.5rem;
+}
+
+.dados-rapidos p {
+    font-size: 1rem;
+    margin-bottom: 0.4rem;
+}
+
+/* Seção de Conteúdo e Sidebar */
+.perfil-corpo {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 2rem;
+}
+
+.conteudo-texto {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2.5rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+.conteudo-texto h2 {
+    color: var(--texto-escuro);
+    border-left: 4px solid var(--cor-primaria); /* Detalhe azul */
+    padding-left: 10px;
+    margin-bottom: 1.2rem;
+    margin-top: 1.5rem;
+}
+
+.conteudo-texto h2:first-of-type {
+    margin-top: 0;
+}
+
+.conteudo-texto p {
+    color: var(--texto-claro);
+    margin-bottom: 1.2rem;
+    text-align: justify;
+}
+
+/* Sidebar do Partido */
+.sidebar-partido {
+    background-color: var(--card-bg);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    height: fit-content;
+}
+
+.sidebar-partido h3 {
+    margin-bottom: 1.2rem;
+    color: var(--texto-escuro);
+}
+
+.partido-box {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.partido-logo {
+    background-color: var(--cor-primaria);
+    color: var(--cor-secundaria); /* Logo azul com texto amarelo */
+    font-size: 1.6rem;
+    font-weight: 800;
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    margin-bottom: 0.5rem;
+}
+
+.partido-desc {
+    font-size: 0.9rem;
+    color: var(--texto-claro);
+    border-top: 1px solid #eee;
+    padding-top: 0.8rem;
+    margin-top: 0.5rem;
+}
+
+/* ==========================================================================
+   RODAPÉ
+   ========================================================================== */
+.footer-candidato {
+    text-align: center;
+    padding: 2rem 0;
+    color: var(--texto-claro);
+    font-size: 0.9rem;
+    margin-top: 3rem;
+}
+
+/* ==========================================================================
+   RESPONSIVIDADE (Para ficar bonito no celular)
+   ========================================================================== */
+@media (max-width: 768px) {
+    .perfil-topo {
+        flex-direction: column;
+        text-align: center;
+        padding: 1.5rem;
+    }
+    
+    .perfil-corpo {
+        grid-template-columns: 1fr;
+    }
+
+    .foto-container {
+        width: 150px;
+        height: 150px;
+    }
+}
