@@ -1,24 +1,21 @@
 :root {
     /* Paleta temática do candidato (Mobiliza) */
-    --cor-primaria: #0d47a1;       /* Azul Royal Sólido */
+    --cor-primaria: #0d47a1;       
     --cor-primaria-hover: #0a3161; 
-    --cor-secundaria: #ffd600;     /* Amarelo Vibrante para detalhes */
-    --cor-badge: #d9e6f2;          /* Azul clarinho para o badge */
+    --cor-secundaria: #ffd600;     
+    --cor-badge: #d9e6f2;         
     --cor-texto-badge: #0d47a1;    
     
-    /* Fundo Temático Azul-Celeste Pálido (Suave e elegante) */
-    --bg-gradiente-inicio: #f0f7ff; /* Azul gelo muito claro */
-    --bg-gradiente-fim: #e6eff7;    /* Transição para cinza-azulado pálido */
+    --bg-gradiente-inicio: #f0f7ff; 
+    --bg-gradiente-fim: #e6eff7;    
     
-    /* Configurações Globais de Layout */
     --texto-escuro: #101d2c;       
     --texto-claro: #3e4d5e;        
-    --card-bg: #f8fbff;            /* Cards com tom off-white friamente azulado */
+    --card-bg: #f8fbff;            
 }
 
-/* ==========================================================================
-   ESTILOS GERAIS
-   ========================================================================== */
+/* ESTILOS GERAIS*/
+
 * {
     margin: 0;
     padding: 0;
@@ -34,12 +31,11 @@ body {
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   CABEÇALHO INTERNO
-   ========================================================================== */
+/*CABEÇALHO INTERNO*/
+
 .header-candidato {
     background-color: var(--card-bg);
-    border-bottom: 3px solid var(--cor-secundaria); /* Linha amarela Mobiliza */
+    border-bottom: 3px solid var(--cor-secundaria); 
     padding: 1rem 0;
     position: sticky;
     top: 0;
@@ -75,9 +71,8 @@ body {
     font-weight: 500;
 }
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (LAYOUT)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL */
+
 .perfil-container {
     max-width: 1000px;
     margin: 2rem auto;
@@ -192,6 +187,10 @@ body {
 }
 
 @media (max-width: 768px) {
-    .perfil-topo { flex-direction: column; text-align: center; }
+    .perfil-topo { flex-direction: column; text-align: center; padding: 1.5rem;}
     .perfil-corpo { grid-template-columns: 1fr; }
+    .foto-container {
+        width: 150px;
+        height: 150px;
+    }
 }

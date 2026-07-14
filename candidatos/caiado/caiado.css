@@ -1,27 +1,24 @@
-/* ==========================================================================
-   VARIÁVEIS DE CORES (União Brasil - Azul Escuro e Ouro)
-   ========================================================================== */
+
 :root {
     /* Paleta temática do candidato (União Brasil) */
-    --cor-primaria: #002d62;       /* Azul Escuro União */
+    --cor-primaria: #002d62;       
     --cor-primaria-hover: #001b3d; 
-    --cor-secundaria: #ffb81c;     /* Amarelo/Ouro */
-    --cor-badge: #d0deee;          /* Azul acinzentado claro para badge */
+    --cor-secundaria: #ffb81c;     
+    --cor-badge: #d0deee;          
     --cor-texto-badge: #002d62;    
     
-    /* Fundo Temático Azul-Acinzentado Suave (Fundo elegante sem branco) */
-    --bg-gradiente-inicio: #ebf1f6; /* Azul bem clarinho fosco no topo */
-    --bg-gradiente-fim: #dae3eb;    /* Cinza-azulado suave no final */
+
+    --bg-gradiente-inicio: #ebf1f6; 
+    --bg-gradiente-fim: #dae3eb;    
     
-    /* Configurações Globais de Layout */
-    --texto-escuro: #101d2c;       /* Texto quase preto azulado */
-    --texto-claro: #3e4d5e;        /* Texto secundário cinza-escuro */
-    --card-bg: #f4f8fb;            /* Cards em um tom off-white levemente azulado */
+   
+    --texto-escuro: #101d2c;       
+    --texto-claro: #3e4d5e;       
+    --card-bg: #f4f8fb;            
 }
 
-/* ==========================================================================
-   ESTILOS GERAIS
-   ========================================================================== */
+/* ESTILOS GERAIS*/
+
 * {
     margin: 0;
     padding: 0;
@@ -37,12 +34,11 @@ body {
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   CABEÇALHO INTERNO
-   ========================================================================== */
+/* CABEÇALHO INTERNO*/
+
 .header-candidato {
     background-color: var(--card-bg);
-    border-bottom: 3px solid var(--cor-secundaria); /* Detalhe ouro no topo */
+    border-bottom: 3px solid var(--cor-secundaria); 
     padding: 1rem 0;
     position: sticky;
     top: 0;
@@ -78,9 +74,8 @@ body {
     font-weight: 500;
 }
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (LAYOUT)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL*/
+
 .perfil-container {
     max-width: 1000px;
     margin: 2rem auto;
@@ -105,7 +100,7 @@ body {
     height: 200px;
     border-radius: 50%;
     overflow: hidden;
-    border: 4px solid var(--cor-primaria); /* Borda azul marinho */
+    border: 4px solid var(--cor-primaria); 
 }
 
 .foto-candidato {
@@ -160,7 +155,7 @@ body {
 
 .conteudo-texto h2 {
     color: var(--texto-escuro);
-    border-left: 4px solid var(--cor-primaria); /* Detalhe azul */
+    border-left: 4px solid var(--cor-primaria); 
     padding-left: 10px;
     margin-bottom: 1.2rem;
     margin-top: 1.5rem;
@@ -198,7 +193,7 @@ body {
 
 .partido-logo {
     background-color: var(--cor-primaria);
-    color: var(--cor-secundaria); /* Logo azul com texto amarelo */
+    color: var(--cor-secundaria); 
     font-size: 1.6rem;
     font-weight: 800;
     width: 80px;
@@ -218,9 +213,8 @@ body {
     margin-top: 0.5rem;
 }
 
-/* ==========================================================================
-   RODAPÉ
-   ========================================================================== */
+/* RODAPÉ*/
+
 .footer-candidato {
     text-align: center;
     padding: 2rem 0;
@@ -229,9 +223,8 @@ body {
     margin-top: 3rem;
 }
 
-/* ==========================================================================
-   RESPONSIVIDADE (Para ficar bonito no celular)
-   ========================================================================== */
+/* RESPONSIVIDADE */
+
 @media (max-width: 768px) {
     .perfil-topo {
         flex-direction: column;

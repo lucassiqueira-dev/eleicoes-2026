@@ -1,4 +1,4 @@
-// Banco de dados interno do app - 9 candidatos divididos entre SP, MG, RJ e GO
+// Banco de dados e lógica de controle dos pré-candidatos e formulário de contato
 const candidatos = [
     {
         id: "lula",
@@ -10,7 +10,7 @@ const candidatos = [
         slogan: "Reconstruir o Brasil com inclusão social, união e desenvolvimento.",
         foto: "assets/fotos/lula.jpg",
         link: "candidatos/lula/lula.html",
-        corDestaque: "#c62828" // Vermelho PT
+        corDestaque: "#c62828" 
     },
     {
         id: "zema",
@@ -22,7 +22,7 @@ const candidatos = [
         slogan: "Mais oportunidades, menos burocracia e respeito ao dinheiro público.",
         foto: "assets/fotos/zema.jpg",
         link: "candidatos/zema/zema.html",
-        corDestaque: "#ff6a00" // Laranja NOVO
+        corDestaque: "#ff6a00" 
     },
     {
         id: "flavio-bolsonaro",
@@ -34,7 +34,7 @@ const candidatos = [
         slogan: "Defesa das liberdades individuais, livre mercado e values conservadores.",
         foto: "assets/fotos/flavio-bolsonaro.jpg",
         link: "candidatos/flavio-bolsonaro/flavio.html",
-        corDestaque: "#0e3975" // Azul PL
+        corDestaque: "#0e3975" 
     },
     {
         id: "caiado",
@@ -46,7 +46,7 @@ const candidatos = [
         slogan: "Segurança pública como prioridade máxima, ordem e desenvolvimento no campo.",
         foto: "assets/fotos/caiado.jpg",
         link: "candidatos/caiado/caiado.html",
-        corDestaque: "#1d3f82" // Azul União Brasil
+        corDestaque: "#1d3f82" 
     },
     {
         id: "daciolo",
@@ -58,7 +58,7 @@ const candidatos = [
         slogan: "Pela honra e glória do Senhor Jesus, o Brasil será uma nação soberana.",
         foto: "assets/fotos/daciolo.jpg",
         link: "candidatos/cabo-daciolo/daciolo.html",
-        corDestaque: "#0066b2" // Azul Mobiliza
+        corDestaque: "#0066b2" 
     },
     {
         id: "renan-santos",
@@ -70,7 +70,7 @@ const candidatos = [
         slogan: "Uma nova alternativa de lei, ordem e modernização estrutural para o Brasil.",
         foto: "assets/fotos/renan.jpg",
         link: "candidatos/renan-santos/renan.html",
-        corDestaque: "#e09e00" // Amarelo Mostarda Missão
+        corDestaque: "#e09e00" 
     },
     {
         id: "joaquim-barbosa",
@@ -82,7 +82,7 @@ const candidatos = [
         slogan: "Rigor constitucional, combate implacável à corrupção e justiça para todos.",
         foto: "assets/fotos/barbosa.jpg",
         link: "candidatos/joaquim-barbosa/joaquim.html",
-        corDestaque: "#0d47a1" // Azul Real DC
+        corDestaque: "#0d47a1" 
     },
     {
         id: "augusto-cury",
@@ -94,7 +94,7 @@ const candidatos = [
         slogan: "Gerenciar as emoções é o primeiro passo para uma sociedade altruísta, tolerante e sábia.",
         foto: "assets/fotos/cury.jpg",
         link: "candidatos/augusto-cury/augusto.html",
-        corDestaque: "#10305c" // Azul Escuro Avante
+        corDestaque: "#10305c" 
     },
     {
         id: "rui-pimenta",
@@ -106,16 +106,14 @@ const candidatos = [
         slogan: "Governo dos trabalhadores! Quem bate cartão, não vota em patrão.",
         foto: "assets/fotos/rui-pimenta.jpg",
         link: "candidatos/rui-pimenta/rui.html",
-        corDestaque: "#b20d0d" // Vermelho PCO
+        corDestaque: "#b20d0d" 
     }
 ];
 
-// Captura de elementos do DOM
-const gridCandidatos = document.getElementById("grid-candidatos");
-const inputBusca = document.getElementById("busca-candidato");
-const selectEstado = document.getElementById("filtro-estado");
+const gridCandidatos = document.querySelector("#grid-candidatos");
+const inputBusca = document.querySelector("#busca-candidato");
+const selectEstado = document.querySelector("#filtro-estado");
 
-// Renderiza a lista de candidatos no grid
 function renderizarCards(lista) {
     gridCandidatos.innerHTML = "";
 
@@ -146,7 +144,6 @@ function renderizarCards(lista) {
     });
 }
 
-// Filtro integrado
 function filtrar() {
     const termo = inputBusca.value.toLowerCase().trim();
     const estado = selectEstado.value;
@@ -162,26 +159,19 @@ function filtrar() {
     renderizarCards(filtrados);
 }
 
-// Vincula os eventos aos filtros
 inputBusca.addEventListener("input", filtrar);
 selectEstado.addEventListener("change", filtrar);
 
-// Inicializa o painel principal
 document.addEventListener("DOMContentLoaded", () => {
     renderizarCards(candidatos);
 });
 
-// ==========================================================================
-// INTEGRAÇÃO COM API VIACEP E ENVIO DO FORMULÁRIO (REQUISITOS DO PROJETO)
-// ==========================================================================
+const inputCep = document.querySelector("#cep");
+const inputCidadeEstado = document.querySelector("#cidade-estado");
+const formContato = document.querySelector("#form-contato");
 
-const inputCep = document.getElementById("cep");
-const inputCidadeEstado = document.getElementById("cidade-estado");
-const formContato = document.getElementById("form-contato");
-
-// Consulta API ViaCep ao digitar o CEP
 inputCep.addEventListener("blur", async () => {
-    const cep = inputCep.value.replace(/\D/g, ""); // Remove caracteres não numéricos
+    const cep = inputCep.value.replace(/\D/g, "");
 
     if (cep.length === 8) {
         try {
@@ -189,7 +179,6 @@ inputCep.addEventListener("blur", async () => {
             const dados = await resposta.json();
             
             if (!dados.erro) {
-                // ALTERADO: Agora preenche APENAS com o nome da cidade
                 inputCidadeEstado.value = dados.localidade; 
             } else {
                 alert("CEP não encontrado. Por favor, digite novamente.");
@@ -201,15 +190,12 @@ inputCep.addEventListener("blur", async () => {
     }
 });
 
-// Ação de envio do formulário (Feedback visual para o usuário)
 formContato.addEventListener("submit", (evento) => {
-    evento.preventDefault(); // Impede a página de recarregar
+    evento.preventDefault();
     
-    const nome = document.getElementById("nome").value;
+    const nome = document.querySelector("#nome").value;
     
-    // Alerta de sucesso personalizado
     alert(`Obrigado pelo contato, ${nome}! Suas informações e sua mensagem foram enviadas com sucesso.`);
     
-    // Limpa o formulário após o envio
     formContato.reset();
 });

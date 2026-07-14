@@ -1,27 +1,21 @@
-/* ==========================================================================
-   VARIÁVEIS DE CORES (PL - Verde, Azul e Amarelo)
-   ========================================================================== */
 :root {
     /* Paleta temática do candidato (PL - Azul e Amarelo) */
-    --cor-primaria: #0e3077;       /* Azul Escuro do PL */
-    --cor-primaria-hover: #051a44; /* Azul mais escuro */
-    --cor-secundaria: #ffcc00;     /* Amarelo */
-    --cor-badge: #d2e4d0;          /* Verde suave para o badge */
-    --cor-texto-badge: #0b501c;    /* Texto verde escuro para o badge */
+    --cor-primaria: #0e3077;      
+    --cor-primaria-hover: #051a44; 
+    --cor-secundaria: #ffcc00;   
+    --cor-badge: #d2e4d0;          
+    --cor-texto-badge: #0b501c;  
     
-    /* Fundo Temático Verde Suave */
-    --bg-gradiente-inicio: #eef5ed; /* Um verde-claro bem refrescante no topo */
-    --bg-gradiente-fim: #dfebdcf5;  /* Tom de verde levemente mais cinza para o final */
+    --bg-gradiente-inicio: #eef5ed; 
+    --bg-gradiente-fim: #dfebdcf5;  
     
-    /* Configurações Globais de Layout */
-    --texto-escuro: #112211;       /* Texto quase preto com um toque de verde */
-    --texto-claro: #3b4e3c;        /* Texto secundário cinza-esverdeado */
-    --card-bg: #f5f9f4;            /* Cards agora são um "off-white" levemente verde, em vez de branco puro */
+    --texto-escuro: #112211;       
+    --texto-claro: #3b4e3c;        
+    --card-bg: #f5f9f4;            
 }
 
-/* ==========================================================================
-   ESTILOS GERAIS
-   ========================================================================== */
+/* ESTILOS GERAIS*/
+
 * {
     margin: 0;
     padding: 0;
@@ -37,12 +31,11 @@ body {
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   CABEÇALHO INTERNO
-   ========================================================================== */
+/* CABEÇALHO INTERNO*/
+
 .header-candidato {
     background-color: var(--card-bg);
-    border-bottom: 3px solid var(--cor-secundaria); /* Detalhe amarelo no topo */
+    border-bottom: 3px solid var(--cor-secundaria); 
     padding: 1rem 0;
     position: sticky;
     top: 0;
@@ -78,9 +71,7 @@ body {
     font-weight: 500;
 }
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (LAYOUT)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL */
 .perfil-container {
     max-width: 1000px;
     margin: 2rem auto;
@@ -105,7 +96,7 @@ body {
     height: 200px;
     border-radius: 50%;
     overflow: hidden;
-    border: 4px solid var(--cor-primaria); /* Borda azul */
+    border: 4px solid var(--cor-primaria); 
 }
 
 .foto-candidato {
@@ -160,7 +151,7 @@ body {
 
 .conteudo-texto h2 {
     color: var(--texto-escuro);
-    border-left: 4px solid var(--cor-primaria); /* Detalhe azul */
+    border-left: 4px solid var(--cor-primaria); 
     padding-left: 10px;
     margin-bottom: 1.2rem;
     margin-top: 1.5rem;
@@ -198,7 +189,7 @@ body {
 
 .partido-logo {
     background-color: var(--cor-primaria);
-    color: var(--cor-secundaria); /* Logo azul com texto amarelo */
+    color: var(--cor-secundaria); 
     font-size: 2rem;
     font-weight: 800;
     width: 80px;
@@ -218,9 +209,8 @@ body {
     margin-top: 0.5rem;
 }
 
-/* ==========================================================================
-   RODAPÉ
-   ========================================================================== */
+/* RODAPÉ*/
+
 .footer-candidato {
     text-align: center;
     padding: 2rem 0;
@@ -229,9 +219,8 @@ body {
     margin-top: 3rem;
 }
 
-/* ==========================================================================
-   RESPONSIVIDADE (Para ficar bonito no celular)
-   ========================================================================== */
+/* RESPONSIVIDADE */
+
 @media (max-width: 768px) {
     .perfil-topo {
         flex-direction: column;

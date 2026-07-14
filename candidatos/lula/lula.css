@@ -1,27 +1,21 @@
-/* ==========================================================================
-   VARIÁVEIS DE CORES (O que você vai mudar para cada candidato!)
-   ========================================================================== */
 :root {
     /* Paleta temática do candidato (PT - Vermelho) */
-    --cor-primaria: #cc1111;       /* Vermelho principal do PT */
-    --cor-primaria-hover: #990000; /* Vermelho escuro para interações */
+    --cor-primaria: #cc1111;   
+    --cor-primaria-hover: #990000; 
     --cor-secundaria: #ffffff;     
-    --cor-badge: #fcdad7;          /* Vermelho/Rosa super claro para o badge de contexto */
+    --cor-badge: #fcdad7;     
     --cor-texto-badge: #cc1111;    
+ 
+    --bg-gradiente-inicio: #fff5f5; 
+    --bg-gradiente-fim: #f9f0f0; 
     
-    /* Fundo Temático Suave (Gradiente com a cor do partido) */
-    --bg-gradiente-inicio: #fff5f5; /* Um tom de vermelho quase branco no topo */
-    --bg-gradiente-fim: #f9f0f0;    /* Um tom levemente acinzentado/rosado embaixo */
-    
-    /* Configurações Globais de Layout */
     --texto-escuro: #1a1a1a;       
     --texto-claro: #444444;        
-    --card-bg: #ffffff;            /* Os cards de conteúdo continuam brancos para excelente legibilidade */
+    --card-bg: #ffffff;       
 }
 
-/* ==========================================================================
-   ESTILOS GERAIS
-   ========================================================================== */
+/* ESTILOS GERAIS*/
+
 * {
     margin: 0;
     padding: 0;
@@ -30,20 +24,18 @@
 }
 
 body {
-    /* Aplica o fundo gradiente usando as variáveis temáticas */
     background: linear-gradient(135deg, var(--bg-gradiente-inicio) 0%, var(--bg-gradiente-fim) 100%);
-    background-attachment: fixed; /* Mantém o gradiente fixado bonito ao rolar a página */
+    background-attachment: fixed; 
     color: var(--texto-escuro);
     line-height: 1.6;
     min-height: 100vh;
 }
 
-/* ==========================================================================
-   CABEÇALHO INTERNO
-   ========================================================================== */
+/*CABEÇALHO INTERNO*/
+
 .header-candidato {
     background-color: var(--card-bg);
-    border-bottom: 2px solid var(--cor-primaria); /* Detalhe na cor do partido */
+    border-bottom: 2px solid var(--cor-primaria); 
     padding: 1rem 0;
     position: sticky;
     top: 0;
@@ -79,9 +71,8 @@ body {
     font-weight: 500;
 }
 
-/* ==========================================================================
-   CONTEÚDO PRINCIPAL (LAYOUT)
-   ========================================================================== */
+/* CONTEÚDO PRINCIPAL */
+
 .perfil-container {
     max-width: 1000px;
     margin: 2rem auto;
@@ -106,7 +97,7 @@ body {
     height: 200px;
     border-radius: 50%;
     overflow: hidden;
-    border: 4px solid var(--cor-primaria); /* Borda na cor do candidato */
+    border: 4px solid var(--cor-primaria); 
 }
 
 .foto-candidato {
@@ -161,7 +152,7 @@ body {
 
 .conteudo-texto h2 {
     color: var(--texto-escuro);
-    border-left: 4px solid var(--cor-primaria); /* Detalhe vertical */
+    border-left: 4px solid var(--cor-primaria); 
     padding-left: 10px;
     margin-bottom: 1.2rem;
     margin-top: 1.5rem;
@@ -219,9 +210,8 @@ body {
     margin-top: 0.5rem;
 }
 
-/* ==========================================================================
-   RODAPÉ
-   ========================================================================== */
+/* RODAPÉ*/
+
 .footer-candidato {
     text-align: center;
     padding: 2rem 0;
@@ -230,9 +220,9 @@ body {
     margin-top: 3rem;
 }
 
-/* ==========================================================================
-   RESPONSIVIDADE (Para ficar bonito no celular)
-   ========================================================================== */
+
+/*RESPONSIVIDADE */
+
 @media (max-width: 768px) {
     .perfil-topo {
         flex-direction: column;

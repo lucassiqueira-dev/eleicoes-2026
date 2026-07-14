@@ -1,11 +1,8 @@
-/* ==========================================================================
-   CONFIGURAÇÕES GLOBAIS E CORES DE SISTEMA
-   ========================================================================== */
 :root {
-    --bg-fundo: #f8fafc;           /* Fundo off-white acinzentado premium */
-    --texto-principal: #0f172a;    /* Azul-escuro quase preto para os títulos */
-    --texto-secundario: #475569;   /* Cinza para descrições longas */
-    --cor-destaque: #0f172a;       /* Cor forte para botões primários */
+    --bg-fundo: #f8fafc;           
+    --texto-principal: #0f172a;  
+    --texto-secundario: #475569;  
+    --cor-destaque: #0f172a;   
     --borda-suave: #e2e8f0;        
     --fundo-card: #ffffff;
     --sombra-premium: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
@@ -32,9 +29,8 @@ body {
     padding: 0 1.5rem;
 }
 
-/* ==========================================================================
-   CABEÇALHO (HEADER)
-   ========================================================================== */
+/* CABEÇALHO (HEADER)*/
+
 .header-principal {
     background-color: #ffffff;
     border-bottom: 1px solid var(--borda-suave);
@@ -74,9 +70,6 @@ body {
     color: var(--texto-principal);
 }
 
-/* ==========================================================================
-   APRESENTAÇÃO (HERO - TOTALMENTE CENTRALIZADA)
-   ========================================================================== */
 .secao-apresentacao {
     padding: 6rem 0;
     text-align: center;
@@ -143,9 +136,8 @@ body {
     transform: scale(0.97);
 }
 
-/* ==========================================================================
-   SEÇÃO DE PESQUISAS
-   ========================================================================== */
+/* SEÇÃO DE PESQUISAS*/
+
 .secao-pesquisas {
     padding: 5rem 0;
     text-align: center;
@@ -204,9 +196,6 @@ body {
     gap: 1rem;
 }
 
-/* ==========================================================================
-   BARRA DE BUSCA CENTRALIZADA
-   ========================================================================== */
 .secao-filtros {
     padding: 4rem 0 2rem 0;
     background-color: #ffffff;
@@ -280,9 +269,8 @@ body {
     border-color: #cbd5e1;
 }
 
-/* ==========================================================================
-   GRID DE CANDIDATOS
-   ========================================================================== */
+/* GRID DE CANDIDATOS*/
+
 .container-grid {
     max-width: 1040px;
     margin: 4rem auto;
@@ -404,9 +392,8 @@ body {
     color: var(--texto-secundario);
 }
 
-/* ==========================================================================
-   RODAPÉ
-   ========================================================================== */
+/* RODAPÉ*/
+
 .footer-principal {
     text-align: center;
     padding: 3rem 0;
